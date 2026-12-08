@@ -65,13 +65,13 @@ public class CellScript : MonoBehaviour
         {
             if (selected)
             {
-                GetComponent<Image>().color = Color.red;
+                GetComponent<Image>().color = Color.green;
                 gm.xstun[xnumber].GetComponent<NumberCellScript>().setnumber2(number);
                 gm.ystun[ynumber].GetComponent<NumberCellScript>().setnumber2(number);
             }
             else
             {
-                GetComponent<Image>().color = Color.blue;
+                GetComponent<Image>().color = Color.red;
                 gm.heart--;
 
             }
@@ -87,7 +87,7 @@ public class CellScript : MonoBehaviour
             }
             else
             {
-                GetComponent<Image>().color = Color.blue;
+                GetComponent<Image>().color = Color.red;
 
             }
             Debug.Log("mavi");
